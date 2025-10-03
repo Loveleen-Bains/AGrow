@@ -191,7 +191,7 @@ const CameraInterface = ({ selectedCrop, onCropChange, onImageCapture, isAnalyzi
                 iconName="Camera"
                 iconPosition="left"
               >
-                {t?.startCamera}
+                {t?.startCamera || 'Start Camera'}
               </Button>
             ) : (
               <>

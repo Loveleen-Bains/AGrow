@@ -10,7 +10,7 @@
 @layer base {
   :root {
     /* Core System Colors */
-    --color-background: #FAFAF9; /* warm off-white */
+    --color-background: #cff4d1; /* warm off-white */
     --color-foreground: #1A1A1A; /* near-black */
     --color-border: #E5E7EB; /* light gray */
     --color-input: #FFFFFF; /* white */
